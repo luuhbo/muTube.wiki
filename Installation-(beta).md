@@ -1,4 +1,3 @@
-# Installation (beta)
 There are no releases as of right now. Here are instructions on how you can (kinda) replicate my setup for testing. 
 # Windows/Linux
 * Linux Machine or Windows Subsystem for Linux
